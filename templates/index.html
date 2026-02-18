@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Recognition</title>
+</head>
+<body>
+    <h1>🍽 Food Recognition & Calorie Estimation</h1>
+    <h2>Upload an Image</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <input type="submit" value="Predict">
+    </form>
+
+    <h2>Or use Webcam</h2>
+    <img src="{{ url_for('video') }}" width="400"><br>
+    <a href="/capture">Capture Image</a>
+</body>
+</html>
